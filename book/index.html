@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Earth by Vibe Holiday | Weekday Booking</title>
+<meta name="description" content="Book a weekday stay at earth by Vibe Holiday, a private tropical estate in Moinabad, Hyderabad. 2 nights for the price of 1, Mon–Thu.">
+<meta name="claude:search" content="Weekday booking page for Earth by Vibe Holiday, a private tropical farmhouse in Moinabad, Hyderabad. Shows open Monday to Thursday dates, applies a 2 nights pay for 1 offer, and lets guests pay an advance by UPI and confirm on WhatsApp.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/600.css">
+<style>
+:root{--navy:#1d3a5f;--navy2:#142a46;--night:#0e1c2f;--rose:#d8a99c;--gold:#e2b65b;--cream:#f7f3ec;--ink:#1b2738;--mut:#6d7684;--line:#e4ddd0;--ok:#eef2f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:Montserrat,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;font-size:15px}
+.serif{font-family:"Playfair Display",Georgia,serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 48px}
+header{background:radial-gradient(120% 90% at 50% 0%,#24476f 0%,var(--navy2) 55%,var(--night) 100%);color:#fff;padding:34px 20px 46px;text-align:center;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 20%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 78% 14%,#fffa 50%,transparent 51%),radial-gradient(1.5px 1.5px at 88% 40%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 30% 8%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 55% 28%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 6% 46%,#fff6 50%,transparent 51%);pointer-events:none}
+.logo{position:relative;display:inline-block}
+.roof{width:74px;height:16px;margin:0 auto -2px;background:var(--rose);clip-path:polygon(14% 100%,50% 0,86% 100%)}
+.earth{font-family:"Playfair Display",Georgia,serif;font-size:54px;line-height:1;letter-spacing:.01em}
+.byvibe{font-size:10px;letter-spacing:.32em;text-transform:uppercase;opacity:.85;margin-top:6px}
+.byvibe .v{font-family:"Playfair Display",Georgia,serif;font-size:20px;letter-spacing:0;text-transform:none;margin:0 6px;vertical-align:-2px}
+.tagline{font-size:9px;letter-spacing:.38em;opacity:.7;margin-top:6px}
+header h1{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:26px;margin:22px 0 4px;position:relative}
+header p{margin:0;opacity:.8;font-size:13px;letter-spacing:.04em;position:relative}
+.offer{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:16px 18px;margin:-24px 0 18px;position:relative;box-shadow:0 10px 26px rgba(14,28,47,.14);text-align:center}
+.offer .k{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#a77c2a;font-weight:600}
+.offer b{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:24px;display:block;color:var(--navy);margin:4px 0}
+.offer span{font-size:12.5px;color:var(--mut)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:19px;margin:0 0 12px;display:flex;gap:10px;align-items:center;color:var(--navy)}
+h2 .n{font-family:Montserrat,sans-serif;background:var(--navy);color:#fff;border-radius:50%;width:24px;height:24px;font-size:12px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.intro{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:17px;color:var(--navy);text-align:center}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12.5px;color:var(--mut);margin-top:12px}
+.perks div{background:var(--cream);border-radius:10px;padding:8px 10px}
+.week{margin-bottom:10px}
+.wk{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.day{border:1px solid var(--line);border-radius:10px;padding:6px 0;text-align:center;font-size:12px;background:#fff;cursor:pointer;min-height:50px;transition:all .15s}
+.day:hover:not(.off){border-color:var(--navy)}
+.day .dn{font-size:9.5px;letter-spacing:.08em;color:var(--mut);text-transform:uppercase}
+.day .dd{font-family:"Playfair Display",Georgia,serif;font-size:18px}
+.day.off{background:#f2efe9;color:#b9b5ac;cursor:not-allowed;border-style:dashed}
+.day.off .dn{color:#c9c5bc}
+.day.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+.day.sel .dn{color:#c9d6e6}
+.day.sel2{background:#3b5c86;color:#fff;border-color:#3b5c86}
+.day.sel2 .dn{color:#c9d6e6}
+.legend{font-size:12px;color:var(--mut);margin-top:8px}
+.legend a{color:var(--navy)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;background:#fff;text-align:left;font:inherit;color:inherit}
+.opt.on{border-color:var(--navy);background:var(--ok);box-shadow:inset 0 0 0 1px var(--navy)}
+.opt[disabled]{opacity:.45;cursor:not-allowed}
+.opt b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:18px;color:var(--navy)}
+.opt small{color:var(--mut);font-size:12.5px}
+.tag{display:inline-block;background:var(--gold);color:var(--night);font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:20px;padding:2px 9px;margin-top:6px}
+label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:12px 0 5px}
+input{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(29,58,95,.12)}
+.sum{font-size:14px}
+.sum .row{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.sum .tot{border-top:1px solid var(--line);margin-top:6px;padding-top:10px;font-weight:600;font-size:16px;color:var(--navy)}
+.sum .adv{color:#a77c2a;font-weight:600}
+.strike{text-decoration:line-through;color:var(--mut);font-weight:400;margin-right:6px}
+.btn{display:block;width:100%;text-align:center;padding:15px;border-radius:30px;font-weight:600;font-size:15px;letter-spacing:.04em;text-decoration:none;border:0;cursor:pointer;margin-top:12px;font-family:inherit}
+.btn.pay{background:var(--navy);color:#fff}
+.btn.wa{background:#25d366;color:#fff}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+.upi{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px}
+.upi code{background:var(--cream);padding:7px 10px;border-radius:8px;flex:1;overflow:auto}
+.upi button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit;color:var(--navy)}
+#qr{display:flex;justify-content:center;margin-top:12px}
+#qr img,#qr canvas{border:8px solid #fff;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.note{font-size:12px;color:var(--mut);margin-top:8px}
+.hint{font-size:13px;color:#7a5a1c;background:#fbf3e1;border-radius:10px;padding:10px 12px;margin-top:10px}
+.steps{font-size:13px;color:var(--mut);margin:10px 0 0;padding-left:18px}
+footer{text-align:center;font-size:12px;color:var(--mut);margin-top:22px}
+footer .tl{font-size:9px;letter-spacing:.38em;color:var(--navy);margin-top:10px;opacity:.7}
+.qrbox{text-align:center;margin:12px 0 4px}.qrbox img{border:1px solid var(--line);border-radius:12px;padding:6px;background:#fff;max-width:70%;height:auto}.qrcap{font-size:14px;color:var(--navy);margin-top:6px}.qrsub{font-size:11px;color:var(--mut)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><div class="roof"></div><div class="earth">earth</div><div class="byvibe">by<span class="v">Vibe</span>holiday</div><div class="tagline">REVIVE. REJOICE. REPEAT.</div></div>
+  <h1>Book a Weekday Stay</h1>
+  <p>Hyderabad's own tropical escape · Moinabad</p>
+</header>
+<div class="wrap">
+  <div class="offer" id="offerBox"><div class="k">Weekday offer</div><b>2 nights, pay for 1</b><span id="offerTerms"></span></div>
+
+  <div class="card">
+    <div class="intro">The whole farmhouse, just for your group.</div>
+    <div class="perks"><div>🌊 Private plunge pools</div><div>🛖 Boho-inspired villas</div><div>🌴 Lush tropical lawns</div><div>🏓 Floodlit pickleball</div><div>🛏 Stay for up to 20</div><div>📍 Moinabad, near the city</div></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">1</span>Pick your check-in date</h2>
+    <div id="cal"></div>
+    <div class="legend">Only Mon–Thu nights can be booked here. For Fri–Sun, <a id="wkndLink" href="#">message us on WhatsApp</a>.</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">2</span>How many nights?</h2>
+    <div class="opts">
+      <button class="opt" id="n1" type="button"><b>1 night</b><small id="p1"></small></button>
+      <button class="opt" id="n2" type="button"><b>2 nights</b><small id="p2"></small><div class="tag" id="tag2">Pay for 1</div></button>
+    </div>
+    <div class="note" id="n2why"></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">3</span>Your details</h2>
+    <label for="nm">Name</label><input id="nm" autocomplete="name" placeholder="Your name">
+    <label for="ph">Phone (WhatsApp)</label><input id="ph" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile">
+    <label for="gs">Number of guests</label><input id="gs" inputmode="numeric" placeholder="e.g. 12">
+  </div>
+
+  <div class="card">
+    <h2><span class="n">4</span>Pay advance &amp; confirm</h2>
+    <div class="sum" id="sum"><div class="note">Pick a date to see your price.</div></div>
+    <div id="payBox" class="hide">
+      <a class="btn pay" href="upi://pay?pa=Vyapar.173031732264@hdfcbank&pn=Vibe%20Holiday&am=10000&mc=8999&cu=INR&tn=Earth%20weekday%20advance">Pay ₹10,000 by UPI</a>
+      <div class="note" style="text-align:center">Opens GPay / PhonePe / Paytm on your phone. On a computer, scan the QR below.</div>
+      <div class="qrbox"><img src="data:image/png;base64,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" alt="UPI QR code to pay ₹10,000 advance to Vibe Holiday" width="220" height="220"><div class="qrcap">Scan to pay <b>₹10,000</b> advance</div><div class="qrsub">GPay · PhonePe · Paytm · any UPI app</div></div>
+      <div class="upi"><code id="upiId"></code><button type="button" id="copyUpi">Copy</button></div>
+      <ol class="steps"><li>Tap <b>Pay ₹10,000 by UPI</b>, or scan the QR, or pay to the UPI ID above.</li><li>Tap <b>Confirm on WhatsApp</b> and send us the payment screenshot.</li><li>We confirm your dates on WhatsApp.</li></ol>
+    </div>
+    <div id="noUpi" class="hint hide">Send us your booking on WhatsApp and we'll share payment details right away.</div>
+    <a class="btn wa" id="waBtn" href="#" target="_blank" rel="noopener" aria-disabled="true">Confirm on WhatsApp</a>
+    <div class="note" id="formNote">Fill in your name, phone and guests to continue.</div>
+  </div>
+  <footer>Dates are confirmed once we receive your advance. Check-in 12 pm · Check-out 11 am.<div class="tl">REVIVE. REJOICE. REPEAT.</div></footer>
+</div>
+<script>
+/* ===== Settings: change these ===== */
+const CFG={
+  upi:"Vyapar.173031732264@hdfcbank",               // business UPI ID, e.g. vibeholiday@okaxis
+  payee:"Vibe Holiday",
+  wa:"919126177777",               // manager's WhatsApp, with country code, e.g. 919876543210
+  nightly:40000,          // weekday price per night, full property (₹)
+  advance:10000,          // fixed advance paid online (₹)
+  bookBy:"2026-12-31",    // offer: book by
+  stayTill:"2027-01-31",  // offer: stays till
+  blocked:["2026-12-31","2027-01-13","2027-01-14","2027-01-15","2027-01-18"] // nights not available (check-in dates)
+};
+/* ================================== */
+const $=id=>document.getElementById(id);
+const DN=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const fmt=d=>DN[d.getDay()]+" "+d.getDate()+" "+MN[d.getMonth()];
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const today=new Date();today.setHours(0,0,0,0);
+const stayEnd=new Date(CFG.stayTill+"T00:00:00");
+const offerLive=today<=new Date(CFG.bookBy+"T00:00:00");
+const blocked=new Set(CFG.blocked);
+const nightOK=d=>{const w=d.getDay();return w>=1&&w<=4&&d>today&&add(d,1)<=add(stayEnd,1)&&!blocked.has(iso(d))};
+let sel=null,nights=1;
+
+$("offerTerms").textContent=offerLive?"Book 2 back-to-back nights, Mon–Thu, and the second night is free. Valid on stays till 31 Jan · Book by 31 Dec.":"Weekday stays, Mon–Thu.";
+if(!offerLive){$("offerBox").querySelector("b").textContent="Weekday getaway";$("tag2").classList.add("hide")}
+
+function drawCal(){
+  const cal=$("cal");cal.textContent="";
+  let start=add(today,1);start=add(start,-((start.getDay()+6)%7)); // Monday
+  for(let w=start;w<=stayEnd;w=add(w,7)){
+    let any=false;for(let i=0;i<4;i++)if(nightOK(add(w,i)))any=true;
+    if(!any)continue;
+    const wk=document.createElement("div");wk.className="week";
+    const t=document.createElement("div");t.className="wk";t.textContent="Week of "+add(w,0).getDate()+" "+MN[add(w,0).getMonth()];wk.appendChild(t);
+    const g=document.createElement("div");g.className="days";
+    for(let i=0;i<7;i++){
+      const d=add(w,i),ok=nightOK(d),k=iso(d);
+      const b=document.createElement("div");b.className="day"+(ok?"":" off");
+      if(sel&&k===iso(sel))b.classList.add("sel");
+      if(sel&&nights===2&&k===iso(add(sel,1)))b.classList.add("sel2");
+      const a=document.createElement("div");a.className="dn";a.textContent=DN[d.getDay()];
+      const c=document.createElement("div");c.className="dd";c.textContent=d.getDate();
+      b.append(a,c);
+      if(ok){b.setAttribute("role","button");b.tabIndex=0;b.onclick=()=>pick(d);b.onkeydown=e=>{if(e.key==="Enter")pick(d)}}
+      else if(d.getDay()===5||d.getDay()===6||d.getDay()===0)b.title="Weekend: message us";
+      g.appendChild(b);
+    }
+    wk.appendChild(g);cal.appendChild(wk);
+  }
+}
+const can2=()=>sel&&nightOK(add(sel,1));
+function pick(d){sel=d;if(nights===2&&!can2())nights=1;render()}
+$("n1").onclick=()=>{nights=1;render()};
+$("n2").onclick=()=>{if(can2()){nights=2;render()}};
+["nm","ph","gs"].forEach(id=>$(id).addEventListener("input",render));
+function copyText(t,btn){const done=()=>{btn.textContent="Copied";setTimeout(()=>btn.textContent="Copy",2000)};try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.focus();a.select();try{document.execCommand("copy");done()}catch(e){}a.remove()}}
+$("copyUpi").onclick=()=>copyText(CFG.upi,$("copyUpi"));
+
+function price(){const full=CFG.nightly*nights;const pay=(nights===2&&offerLive)?CFG.nightly:full;return{full,pay,adv:Math.min(CFG.advance,pay)}}
+function render(){
+  drawCal();
+  $("n1").classList.toggle("on",nights===1);$("n2").classList.toggle("on",nights===2);
+  $("p1").textContent=inr(CFG.nightly);
+  $("p2").textContent=offerLive?inr(CFG.nightly)+" total":inr(CFG.nightly*2);
+  $("n2").disabled=!!sel&&!can2();
+  $("n2why").textContent=sel&&!can2()?"The next night isn't a bookable weekday night, so only 1 night is possible from this date.":"";
+  const sum=$("sum");sum.textContent="";
+  if(!sel){const n=document.createElement("div");n.className="note";n.textContent="Pick a date to see your price.";sum.appendChild(n);$("payBox").classList.add("hide");$("noUpi").classList.add("hide");setWa(null);return}
+  const p=price(),out=add(sel,nights);
+  const row=(a,b,cls)=>{const r=document.createElement("div");r.className="row"+(cls?" "+cls:"");const x=document.createElement("span");x.textContent=a;const y=document.createElement("span");if(b instanceof Node)y.appendChild(b);else y.textContent=b;r.append(x,y);sum.appendChild(r)};
+  row("Check-in",fmt(sel));row("Check-out",fmt(out));
+  if(p.pay<p.full){const s=document.createElement("span");const st=document.createElement("span");st.className="strike";st.textContent=inr(p.full);s.append(st,document.createTextNode(inr(p.pay)));row("Total (2 nights, pay 1)",s,"tot")}
+  else row("Total ("+nights+" night"+(nights>1?"s":"")+")",inr(p.pay),"tot");
+  row("Advance to pay now",inr(p.adv),"adv");
+  row("Balance at check-in",inr(p.pay-p.adv));
+  if(CFG.upi){
+    $("payBox").classList.remove("hide");$("noUpi").classList.add("hide");
+    $("upiId").textContent=CFG.upi;
+    }else{$("payBox").classList.add("hide");$("noUpi").classList.remove("hide")}
+  setWa(p,out);
+}
+function setWa(p,out){
+  const nm=$("nm").value.trim(),ph=$("ph").value.trim(),gs=$("gs").value.trim();
+  const ready=p&&nm&&ph.replace(/\D/g,"").length>=10&&gs;
+  $("waBtn").setAttribute("aria-disabled",ready?"false":"true");
+  $("formNote").textContent=!p?"Pick a date first.":ready?(CFG.upi?"Pay first, then send us the payment screenshot on WhatsApp.":"We'll reply with payment details."):"Fill in your name, phone and guests to continue.";
+  if(!ready){$("waBtn").href="#";return}
+  const lines=["Hi Earth by Vibe Holiday! I'd like to book a weekday stay.","","Check-in: "+fmt(sel),"Check-out: "+fmt(out),"Nights: "+nights+(nights===2&&offerLive?" (2 nights, pay 1 offer)":""),"Guests: "+gs,"Name: "+nm,"Phone: "+ph,"Total: "+inr(p.pay),"Advance: "+inr(p.adv)];
+  if(CFG.upi)lines.push("","Payment screenshot attached.");
+  $("waBtn").href="https://wa.me/"+CFG.wa.replace(/\D/g,"")+"?text="+encodeURIComponent(lines.join("\n"));
+}
+$("wkndLink").href="https://wa.me/"+CFG.wa.replace(/\D/g,"")+"?text="+encodeURIComponent("Hi Earth by Vibe Holiday! I'd like to check weekend availability.");
+render();
+</script>
+</body>
+</html>
